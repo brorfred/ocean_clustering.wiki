@@ -3,7 +3,8 @@ This this is a repository of information, code, and algorithms to be used for cl
 The first version is based on different datasets resampled in space to the Darwin 1/2° grid and aggregated in time to monthly climatologies.
 
  # Datasets
- * Temperature
+ 
+ ## Temperature
  * Salinity
  * Reflectance
  * Chl
