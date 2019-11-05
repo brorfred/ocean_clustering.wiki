@@ -1,6 +1,6 @@
-Welcome to the ocean_clustering wiki!
-
 This this is a repository of information, code, and algorithms to be used for clustering and classification projects in ocean sciences. 
+
+The first version is based on different datasets resampled in space to the Darwin 1/2° grid and aggregated in time to monthly climatologies.
 
  # Datasets
  * Temperature
