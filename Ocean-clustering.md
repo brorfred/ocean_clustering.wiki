@@ -10,10 +10,10 @@ The first version is based on different datasets resampled in space to the Darwi
  * Reflectance
  * Chl
  * Mixed layer depth
-MIMOC (Monthly Isopycnal / Mixed-layer Ocean Climatology) has a range from 80°S to 90°N  with an 0.5° lateral resolution. The fields are based mostly on Argo CTD data, supplemented by shipboard and Ice-Tethered Profiler CTD data. The maps mostly reflect the modern ocean state, although they relax back to historic data from as early as the 1970s when no recent data are available for a region or season. 
+MIMOC (Monthly Isopycnal / Mixed-layer Ocean Climatology) has a range from 80°S to 90°N  with an 0.5° lateral resolution and a monthly resolution in time. The fields are based mostly on Argo CTD data, supplemented by shipboard and Ice-Tethered Profiler CTD data. The maps mostly reflect the modern ocean state, although they relax back to historic data from as early as the 1970s when no recent data are available for a region or season. 
 
-[https://www.pmel.noaa.gov/mimoc/][https://www.pmel.noaa.gov/mimoc/]
-[Original datasets][https://www.pmel.noaa.gov/mimoc/data/MIMOC_ML_v2.2wm_CT_SA.zip]
+[https://www.pmel.noaa.gov/mimoc/](https://www.pmel.noaa.gov/mimoc/)
+[Original datasets](https://www.pmel.noaa.gov/mimoc/data/MIMOC_ML_v2.2wm_CT_SA.zip)
 
  * Bottom depth
  * Wind speed
