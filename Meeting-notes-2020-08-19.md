@@ -39,17 +39,24 @@
 	B. Ocean optics book?
 	C. Physical principles of ocean remote sensing.
 
+## Chat log
 
- ``` believe the path to the relevant cs510 run is /nfs/micklab004/jahn/nobackup/ecco2/cube92/diags/c65u/FW/ ```
+elieve the path to the relevant cs510 run is /nfs/micklab004/jahn/nobackup/ecco2/cube92/diags/c65u/FW/
 
-From Christopher N Hill to Everyone: 
-(16:20) Great - this is gradually making it into netcdf, but its taking a while From Christopher N Hill to Everyone: (16:24) Current status looks to be - http://engaging-opendap.mit.edu:8080/las/UI.vm#panelHeaderHidden=false;differences=false;autoContour=false;xCATID=C5A1DDE524575C581973BE739E97B5F7;xDSID=id-ad1f5ee270;varid=TRAC21-id-ad1f5ee270;imageSize=auto;over=xy;compute=Nonetoken;zlo=5;zhi=5;tlo=31-Dec-1993%2000:00;thi=31-Dec-1993%2000:00;catid=C5A1DDE524575C581973BE739E97B5F7;dsid=id-ad1f5ee270;varid=TRAC21-id-ad1f5ee270;avarcount=0;xlo=-179.99833333334;xhi=180.00166666666;ylo=-90;yhi=90;operation_id=Plot_2D_XY_zoom;view=xy F
+### From Christopher N Hill to Everyone:(16:20) 
+Great - this is gradually making it into netcdf, but its taking a while From Christopher N Hill to Everyone: (16:24) Current status looks to be - http://engaging-opendap.mit.edu:8080/las/UI.vm#panelHeaderHidden=false;differences=false;autoContour=false;xCATID=C5A1DDE524575C581973BE739E97B5F7;xDSID=id-ad1f5ee270;varid=TRAC21-id-ad1f5ee270;imageSize=auto;over=xy;compute=Nonetoken;zlo=5;zhi=5;tlo=31-Dec-1993%2000:00;thi=31-Dec-1993%2000:00;catid=C5A1DDE524575C581973BE739E97B5F7;dsid=id-ad1f5ee270;varid=TRAC21-id-ad1f5ee270;avarcount=0;xlo=-179.99833333334;xhi=180.00166666666;ylo=-90;yhi=90;operation_id=Plot_2D_XY_zoom;view=xy F
 
-```From Gael Forget to Everyone: (16:28) And in case you need tools to read Oliver’s files, the ones I wrote at the time should be under `CS510/` @ https://github.com/darwinproject/CBIOMES-Processing.m```
+### From Gael Forget to Everyone: (16:28)
+And in case you need tools to read Oliver’s files, the ones I wrote at the time should be under `CS510/` @ https://github.com/darwinproject/CBIOMES-Processing.m```
 
-From Gael Forget to Everyone: (16:31) And the linked file (Screen Shot … jpg) at the top has more detail Oliver’s run
+### From Gael Forget to Everyone: (16:31)
+And the linked file (Screen Shot … jpg) at the top has more detail Oliver’s run
 
-From Gael Forget to Everyone: (16:52) https://www.frontiersin.org/articles/10.3389/feart.2019.00100/full From shubha to Everyone: (16:53) Physical principles of ocean coloraturas remote sensing: Howard Gordon. I think it is free. 
+### From Gael Forget to Everyone: (16:52) 
+https://www.frontiersin.org/articles/10.3389/feart.2019.00100/full
+
+### From shubha to Everyone: (16:53)
+Physical principles of ocean coloraturas remote sensing: Howard Gordon. I think it is free. 
 
 
 
