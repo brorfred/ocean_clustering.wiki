@@ -9,10 +9,12 @@
     2. Oliver Jahn did the runs.
     3. Gael has the path names.
     4. Connect with the climatology.
+
 3. Depth aggregate approach for Chl?
-	A. Currently top ten meters
-	B. Max over 50 meters?
-	C. Steph has a paper.
+    A. Currently top ten meters
+    B. Max over 50 meters?
+    C. Steph has a paper.
+
 4. Other metrics
 	A. Seasonality from Marie-Fanny, 
 	B. Primary Production
