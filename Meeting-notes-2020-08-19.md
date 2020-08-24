@@ -11,9 +11,9 @@
     4. Connect with the climatology.
 
 3. Depth aggregate approach for Chl?
-    A. Currently top ten meters
-    B. Max over 50 meters?
-    C. Steph has a paper.
+    1. Currently top ten meters
+    2. Max over 50 meters?
+    3. Steph has a paper.
 
 4. Other metrics
 	A. Seasonality from Marie-Fanny, 
