@@ -1,10 +1,3 @@
-  
-1. Dog
-    1. German Shepherd
-    2. Belgian Shepherd
-        1. Malinois
-        2. Groenendael
-        3. Tervuren
 
 1. Introduction
     1. Importance to assess the skill of models. Taylor diagrams
