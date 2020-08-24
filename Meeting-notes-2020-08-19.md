@@ -16,17 +16,17 @@
     3. Steph has a paper.
 
 4. Other metrics
-	A. Seasonality from Marie-Fanny, 
-	B. Primary Production
-	C. Absorption
-	D. CDOM
-	E. DOC?
-	F. (Compare with SST)
-	G. (Maybe MLD)
+    1. Seasonality from Marie-Fanny, 
+    2. Primary Production
+    3. Absorption
+    4. CDOM
+    5. DOC?
+
 5. Earth mover distances
-	A. Over the year
-	B. Good places, bad places
-	C. Trades vs Westerlies
+    1. Over the year
+    2. Good places, bad places
+    3. Trades vs Westerlies
+
 6. Arctic
 	A. Look at winter conditions.
 	B. Compare with in-situ abs if possible.
