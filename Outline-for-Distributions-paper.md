@@ -1,7 +1,5 @@
-1. Introduction
-
+  1. Introduction
     a Importance to assess the skill of models. Taylor diagrams
-
     b Importance of variability on different scales in marine ecosystems.
     c Earlier work. Time of emergence. Length of time series to detect trends
     d Our approach
