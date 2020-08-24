@@ -2,12 +2,12 @@
 # CBIOMES Model-Data comparisons
 
 1. Darwin runs
-	A. Use 20190130.cbiomes.global.alpha!
+    A. Use 20190130.cbiomes.global.alpha!
 2. High resolution model
-	A. Available in three daily averages.
-	B. Oliver Jahn.
-	C. Gael has the path names.
-	D. Connect with the climatology.
+    A. Available in three daily averages.
+    B. Oliver Jahn did the runs.
+    C. Gael has the path names.
+    D. Connect with the climatology.
 3. Depth aggregate approach for Chl?
 	A. Currently top ten meters
 	B. Max over 50 meters?
