@@ -1,28 +1,16 @@
 1. Introduction
-
 1.1 Importance to assess the skill of models. Taylor diagrams
-
 1.2 Importance of variability on different scales in marine ecosystems.
-
 1.3 Earlier work. Time of emergence. Length of time series to detect trends
-
 1.4 Our approach
-
 1.5 Brief introduction of the paper
 
-
 2. Methods
-
 2.1 In-situ data
-
 2.1 Description of OC-CCI and SST-CCI
-
 2.2 Description of Darwin runs
-
 2.3 Statistical analysis
-
 2.4 Dominating timescales of variability
-
 2.5 Relative importance of rare events
 
 
