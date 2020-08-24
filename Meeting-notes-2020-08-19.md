@@ -28,19 +28,22 @@
     3. Trades vs Westerlies
 
 6. Arctic
-	A. Look at winter conditions.
-	B. Compare with in-situ abs if possible.
-	C. Test light limitations of productivity.
-	D. Model doesn't resolve ice algae. 
-	E. Certain percent of open water.
-	F. Ice is part of the model.
-	G. Snow isn't.
+    1. Look at winter conditions.
+    2. Compare with in-situ abs if possible.
+    3. Test light limitations of productivity.
+    4. Model doesn't resolve ice algae. 
+    5. Certain percent of open water.
+    6. Ice is part of the model.
+    7. Snow isn't.
+
 7. Distribution of statistics.
+
 8. Send out figures.
+
 9. Most recent review paper for radiative transfer theory.
-	A. Howard Gordon?
-	B. Ocean optics book?
-	C. Physical principles of ocean remote sensing.
+    1. Howard Gordon?
+    2. Ocean optics book?
+    3. Physical principles of ocean remote sensing.
 
 ## Chat log
 
