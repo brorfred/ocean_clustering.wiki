@@ -6,14 +6,12 @@
         2. Groenendael
         3. Tervuren
 
-
-
 1. Introduction
-      a Importance to assess the skill of models. Taylor diagrams
-      b Importance of variability on different scales in marine ecosystems.
-      c Earlier work. Time of emergence. Length of time series to detect trends
-    d Our approach
-    e Brief introduction of the paper
+    1. Importance to assess the skill of models. Taylor diagrams
+    2. Importance of variability on different scales in marine ecosystems.
+    3. Earlier work. Time of emergence. Length of time series to detect trends
+    4. Our approach
+    5. Brief introduction of the paper
 
 2. Methods
 2.1 In-situ data
